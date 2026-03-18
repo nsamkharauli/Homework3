@@ -1,0 +1,30 @@
+
+*{ 
+  list-style: none;
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style-type: none;
+}
+
+header{ background-color: orange;}
+
+
+a{ display: inline-block;}
+
+ul{ 
+  display: flex; }
+  
+
+
+.container{
+  display: flex;
+  max-width: 1200px;
+  height: 100px;
+  margin: auto;
+  justify-content: space-between;
+  gap: 400px;
+  align-items: center;
+ }
+
